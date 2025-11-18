@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Groote";
+  src: url("./assets/fonts/Groote-Regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Optional: make a reusable class */
+.font-groote {
+  font-family: "Groote", sans-serif;
+}

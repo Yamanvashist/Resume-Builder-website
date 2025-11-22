@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { ArrowRight, Sparkles, Zap, Star } from 'lucide-react';
+import {Link} from "react-router-dom"
 
 const Home = () => {
     const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
@@ -78,12 +79,14 @@ const Home = () => {
 
                     {/* CTA Buttons */}
                     <div className="flex flex-col sm:flex-row gap-5 mt-6">
+                        <Link to="/dashboard">
                         <button className="group relative px-10 py-5 bg-linear-to-r from-purple-600 via-pink-600 to-purple-600 bg-size-[200%_auto] text-white text-xl font-bold rounded-2xl shadow-2xl shadow-purple-500/50 hover:shadow-purple-500/70 hover:scale-105 transition-all duration-300 flex items-center gap-3 animate-gradient overflow-hidden">
                             <div className="absolute inset-0 bg-linear-to-r from-purple-400/0 via-white/20 to-purple-400/0 translate-x-full group-hover:translate-x-full transition-transform duration-1000" />
                             <Zap className="w-6 h-6 relative z-10" />
                             <span className="relative z-10">Create Resume</span>
                             <ArrowRight className="w-6 h-6 group-hover:translate-x-2 transition-transform duration-300 relative z-10" />
                         </button>
+                        </Link>
 
                         <button className="group px-10 py-5 bg-white/5 backdrop-blur-sm border-2 border-white/10 text-white text-xl font-semibold rounded-2xl hover:bg-white/10 hover:border-white/20 hover:scale-105 transition-all duration-300 flex items-center gap-3">
                             <span>About Us</span>

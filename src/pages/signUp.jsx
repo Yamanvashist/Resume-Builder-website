@@ -19,7 +19,7 @@ const SignUp = () => {
         username,
         email,
         password,
-      });
+      },{withCredentials : true});
       setMessage(res.data.message);
       setUsername("");
       setEmail("");

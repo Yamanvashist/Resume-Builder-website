@@ -19,7 +19,7 @@ const Login = () => {
       const res = await axios.post("http://localhost:4000/api/user/login", {
         email,
         password,
-      });
+      },{withCredentials : true});
        login({ email });
       setMessage(res.data.message);
       setEmail("");
